@@ -32,9 +32,28 @@ i care about software that does what people actually need
 
 <img src="./assets/h-projects.svg" width="100%" alt="Projects" />
 
-<p align="center">
-  <img src="./assets/projects.svg" width="100%" alt="Soberana, Caravana del Retorno, OSMI treatment prediction, Menta, AQUI-LAB" />
-</p>
+<table>
+  <tr>
+    <td><b>Soberana</b><br/><sub>24 BYTES</sub></td>
+    <td>Credit and loan system: 53 user stories, 11 epics and 190 acceptance criteria.<br/><code>Requirements</code> <code>User stories</code></td>
+  </tr>
+  <tr>
+    <td><b>Caravana del Retorno</b><br/><sub>C0DEWISE</sub></td>
+    <td>Team web app. Frontend work and more than 100 test cases.<br/><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Docker</code></td>
+  </tr>
+  <tr>
+    <td><b>OSMI treatment prediction</b><br/><sub>DATA SCIENCE</sub></td>
+    <td>Who seeks mental health treatment in tech, following CRISP-DM.<br/><code>Python</code> <code>Jupyter</code> <code>CRISP-DM</code></td>
+  </tr>
+  <tr>
+    <td><b>Menta</b><br/><sub>MENTAVRI</sub></td>
+    <td>Mobile and web wellbeing app for the Unicauca hackathon.<br/><code>Mobile</code> <code>Web</code> <code>User stories</code></td>
+  </tr>
+  <tr>
+    <td><b>AQUI-LAB</b><br/><sub>AQUI-LAB</sub></td>
+    <td>Frontend for the lab's platform.<br/><code>Frontend</code></td>
+  </tr>
+</table>
 
 <img src="./assets/h-activity.svg" width="100%" alt="Activity" />
 
